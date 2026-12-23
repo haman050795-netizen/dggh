@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой итоговый проект — Лендинг</title>
+    <style>
+        /* Базовые настройки */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            color: #222;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Кнопки */
+        .btn {
+            display: inline-block;
+            background: #ff5722;
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #e64a19;
+        }
+
+        /* Навигация */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        /* Экран 1: Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #fff;
+            padding-top: 70px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #cbd5e1;
+        }
+
+        /* Общие стили секций */
+        section {
+            padding: 90px 0;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Сетка карточек */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+        .tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0284c7;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        /* Фон для чередования экранов */
+        .bg-light {
+            background: #f8fafc;
+        }
+
+        /* Экран 5: Форма */
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input {
+            padding: 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 30px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <nav>
+                <strong>BRAND.LOGO</strong>
+                <div class="nav-links">
+                    <a href="#about">Преимущества</a>
+                    <a href="#catalog">Услуги</a>
+                    <a href="#reviews">Отзывы</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ЭКРАН 1: Главный баннер -->
+    <div class="hero">
+        <div class="container">
+            <h1>Яркий заголовок вашего проекта</h1>
+            <p>Краткое и понятное описание того, какую проблему решает ваш продукт и почему пользователю стоит остаться на странице.</p>
+            <a href="#contact" class="btn">Оставить заявку</a>
+        </div>
+    </div>
+
+    <!-- ЭКРАН 2: Преимущества -->
+    <section id="about">
+        <div class="container">
+            <h2>Почему выбирают нас</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>01. Качество</h3>
+                    <p>Описание первого важного преимущества вашего проекта в двух-трех предложениях.</p>
+                </div>
+                <div class="card">
+                    <h3>02. Скорость</h3>
+                    <p>Описание второго преимущества: экономия времени, быстрая доставка или поддержка.</p>
+                </div>
+                <div class="card">
+                    <h3>03. Гарантия</h3>
+                    <p>Описание третьего преимущества, которое снимает сомнения клиента.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 3: Каталог / Карточки с тегами -->
+    <section id="catalog" class="bg-light">
+        <div class="container">
+            <h2>Популярные направления</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="tag">Хит продаж</span>
+                    <h3>Базовый тариф</h3>
+                    <p>Подходит для старта. Включает основной набор функций и поддержку.</p>
+                </div>
+                <div class="card">
+                    <span class="tag">Выбор клиентов</span>
+                    <h3>Оптимальный тариф</h3>
+                    <p>Расширенные возможности, персональный менеджер и бонусы.</p>
+                </div>
+                <div class="card">
+                    <span class="tag">Максимум</span>
+                    <h3>Премиум тариф</h3>
+                    <p>Полное сопровождение под ключ и индивидуальные условия.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 4: Отзывы -->
+    <section id="reviews">
+        <div class="container">
+            <h2>Что говорят клиенты</h2>
+            <div class="grid">
+                <div class="card">
+                    <p>«Отличный сервис! Всё сделали точно в срок, результат превзошел ожидания.»</p>
+                    <br><strong>— Алексей Смирнов</strong>
+                </div>
+                <div class="card">
+                    <p>«Очень удобный подход и приятная команда. Буду обращаться снова.»</p>
+                    <br><strong>— Мария Иванова</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 5: Форма заявки -->
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <h2>Оставьте заявку</h2>
+            <form>
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон или Telegram" required>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Мой итоговый проект. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
